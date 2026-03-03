@@ -1,0 +1,113 @@
+/* Hide hamburger menu on desktop/laptop */
+.hide-on-desktop {
+  display: flex;
+}
+@media (min-width: 1024px) {
+  .hide-on-desktop {
+    display: none !important;
+  }
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+/* Prevent horizontal scroll on mobile */
+body {
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+}
+
+/* Media elements should never overflow */
+img,
+video,
+canvas,
+iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Long content should wrap instead of overflowing */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+span {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+pre,
+code,
+table {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  display: block;
+  width: 100%;
+}
+
+/* Responsive breakpoints */
+@media (min-width: 480px) {
+  body {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1280px) {
+  body {
+    font-size: 16px;
+  }
+}
+
+/* Better font rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar for webkit browsers */
+@media (min-width: 1024px) {
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #0673D6;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #0557a8;
+  }
+}

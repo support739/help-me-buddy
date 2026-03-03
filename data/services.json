@@ -1,0 +1,152 @@
+{
+  "index": {
+    "hero": {
+      "badge": "🚀 Complete IT Solutions",
+      "title": "Access All of Our Premium IT Services",
+      "highlight": "IT Services",
+      "description": "From web development to digital marketing, we provide comprehensive technology solutions to help your business thrive in the digital world.",
+      "stats": [
+        { "value": "500+", "label": "Projects Completed" },
+        { "value": "250+", "label": "Happy Clients" },
+        { "value": "98%", "label": "Satisfaction Rate" }
+      ],
+      "primaryCta": { "label": "Explore Services", "href": "#services" },
+      "secondaryCta": { "label": "Get Free Quote", "href": "/contact" }
+    },
+    "categories": [
+      {
+        "title": "Web & App Development",
+        "description": "Build powerful digital experiences",
+        "icon": "💻",
+        "gradient": "from-blue-600 to-blue-800",
+        "services": [
+          { "id": "web-development", "name": "Web Development", "icon": "🌐", "desc": "Custom responsive websites" },
+          { "id": "app-development", "name": "App Development", "icon": "📱", "desc": "Native & cross-platform apps" },
+          { "id": "website-optimization", "name": "Website Optimization", "icon": "⚡", "desc": "Speed & performance boost" },
+          { "id": "it-consulting", "name": "IT Consulting", "icon": "💡", "desc": "Strategic technology advice" }
+        ]
+      },
+      {
+        "title": "Design & Creative Services",
+        "description": "Visual excellence for your brand",
+        "icon": "🎨",
+        "gradient": "from-purple-600 to-pink-600",
+        "services": [
+          { "id": "graphics-designing", "name": "Graphics Design", "icon": "🎨", "desc": "Stunning visual content" }
+        ]
+      },
+      {
+        "title": "Digital Marketing & SEO",
+        "description": "Grow your online presence",
+        "icon": "📈",
+        "gradient": "from-green-600 to-teal-600",
+        "services": [
+          { "id": "digital-marketing", "name": "Digital Marketing", "icon": "📊", "desc": "Data-driven campaigns" },
+          { "id": "seo", "name": "SEO Services", "icon": "🔍", "desc": "Top search rankings" },
+          { "id": "social-media-management", "name": "Social Media", "icon": "📱", "desc": "Community management" }
+        ]
+      },
+      {
+        "title": "Support & Maintenance",
+        "description": "Keep your digital assets running",
+        "icon": "🔧",
+        "gradient": "from-orange-600 to-red-600",
+        "services": [
+          { "id": "website-maintenance", "name": "Website Maintenance", "icon": "🔧", "desc": "Regular updates & fixes" }
+        ]
+      }
+    ],
+    "whyChooseUs": {
+      "title": "Why Choose Help Me Buddy?",
+      "description": "We combine expertise, innovation, and dedication to deliver exceptional results",
+      "items": [
+        {
+          "icon": "🏆",
+          "title": "Proven Expertise",
+          "desc": "7+ years of experience delivering successful projects across industries"
+        },
+        {
+          "icon": "⚡",
+          "title": "Fast Delivery",
+          "desc": "Agile development process ensuring quick turnaround without compromising quality"
+        },
+        {
+          "icon": "💰",
+          "title": "Transparent Pricing",
+          "desc": "No hidden costs. Clear, upfront pricing with flexible payment options"
+        },
+        {
+          "icon": "🤝",
+          "title": "Dedicated Support",
+          "desc": "24/7 customer support and 3 months free maintenance with every project"
+        },
+        {
+          "icon": "🔒",
+          "title": "Security First",
+          "desc": "Enterprise-grade security measures to protect your data and users"
+        },
+        {
+          "icon": "📈",
+          "title": "Result-Driven",
+          "desc": "Focus on measurable outcomes that drive real business growth"
+        },
+        {
+          "icon": "🌟",
+          "title": "Quality Assured",
+          "desc": "Rigorous testing and quality control for bug-free, polished products"
+        },
+        {
+          "icon": "🎯",
+          "title": "Custom Solutions",
+          "desc": "Tailored strategies designed specifically for your unique business needs"
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "description": "Don't just take our word for it - hear from businesses we've helped transform",
+      "items": [
+        {
+          "name": "Rajesh Kumar",
+          "company": "Tech Innovations Pvt Ltd",
+          "role": "CEO",
+          "text": "Help Me Buddy transformed our digital presence completely. Their web development team delivered a stunning, high-performance website that increased our leads by 200%. Highly recommended!",
+          "rating": 5,
+          "image": "👨"
+        },
+        {
+          "name": "Priya Sharma",
+          "company": "Fashion Boutique",
+          "role": "Owner",
+          "text": "The graphics design and social media management services have been game-changing for our brand. Our engagement has tripled, and we are seeing real ROI. Professional team!",
+          "rating": 5,
+          "image": "👩"
+        },
+        {
+          "name": "Amit Patel",
+          "company": "E-commerce Solutions",
+          "role": "Marketing Director",
+          "text": "Their SEO and digital marketing expertise helped us rank #1 for our primary keywords. Traffic and conversions have skyrocketed. Best investment we have made!",
+          "rating": 5,
+          "image": "👨"
+        }
+      ],
+      "cta": {
+        "label": "Read More Reviews on Google",
+        "href": "https://g.page/r/Ccnev7kqCiRnEAE/review"
+      }
+    },
+    "cta": {
+      "title": "Ready to Transform Your Business?",
+      "description": "Let's discuss how our services can help you achieve your digital goals. Get a free consultation and custom quote today!",
+      "stats": [
+        { "value": "Free", "label": "Consultation" },
+        { "value": "24/7", "label": "Support" },
+        { "value": "3 Months", "label": "Free Maintenance" }
+      ],
+      "primaryCta": { "label": "Get Free Quote", "href": "/contact" },
+      "secondaryCta": { "label": "Call Now", "href": "tel:+919119142242" },
+      "note": "No obligation • Quick response • Expert advice"
+    }
+  }
+}

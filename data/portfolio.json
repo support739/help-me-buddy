@@ -1,0 +1,615 @@
+{
+  "placeholders": {
+    "large": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+    "blur": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+  },
+  "categories": [
+    { "id": "all", "name": "All Projects" },
+    { "id": "web", "name": "Web Development" },
+    { "id": "app", "name": "Mobile Apps" },
+    { "id": "design", "name": "Design" },
+    { "id": "marketing", "name": "Digital Marketing" }
+  ],
+  "projects": [
+    {
+      "id": "momentum",
+      "slug": "momentum",
+      "title": "Momentum",
+      "category": "web",
+      "description": "A performance-first fitness platform that turns trial visitors into recurring members with clear journeys, pricing clarity, and bold storytelling.",
+      "client": "Momentum Fitness Co.",
+      "results": "+42% trial conversions",
+      "tags": ["Next.js", "Tailwind CSS", "Analytics", "Performance"],
+      "year": "2025",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "Momentum hero preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "Momentum needed a portfolio-grade story that highlights their method, builds trust fast, and guides visitors to the right membership path.",
+        "timeline": "8 weeks",
+        "role": "Strategy, UX, UI, Web Development",
+        "services": ["Product Storytelling", "Conversion UX", "Design System", "Web Development", "Analytics Setup"],
+        "stack": ["Next.js", "Tailwind CSS", "Motion", "Vercel", "GA4"],
+        "challenge": "The original site had strong visuals but lacked clarity on the membership journey. Pricing was buried, the program overview was fragmented, and the schedule did not feel actionable.",
+        "solution": [
+          "Rebuilt the IA around three core paths: Try, Commit, and Transform.",
+          "Introduced a pricing compare grid with session outcomes and coach matching.",
+          "Created a story-led landing flow with proof, results, and location cues.",
+          "Added a scheduling section with time blocks and coach specialties."
+        ],
+        "highlights": [
+          "Modular hero with clear primary CTA and trust strip.",
+          "Before and after impact blocks tied to real outcomes.",
+          "Calendar preview with micro-copy to reduce anxiety.",
+          "Sticky mobile action bar for trial booking."
+        ],
+        "metrics": [
+          { "label": "Trial conversions", "value": "+42%" },
+          { "label": "Time on page", "value": "+35%" },
+          { "label": "Membership inquiries", "value": "+68%" }
+        ],
+        "deliverables": ["Full website redesign", "Component library", "SEO baseline", "Performance optimization"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Momentum landing flow",
+            "caption": "Narrative-first landing flow and CTA framing.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          },
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Pricing comparison section",
+            "caption": "Clear pricing comparison with outcomes.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          },
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Schedule and coach highlights",
+            "caption": "Schedule blocks and coach specialties.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "modern-ecommerce-platform",
+      "slug": "modern-ecommerce-platform",
+      "title": "Modern E-Commerce Platform",
+      "category": "web",
+      "description": "Full-featured online shopping platform with payment integration, inventory management, and admin dashboard.",
+      "client": "Fashion Retail Store",
+      "results": "+150% online sales",
+      "tags": ["Next.js", "React", "Stripe", "MongoDB"],
+      "year": "2024",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "E-commerce platform preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "A scalable commerce experience with fast product discovery, smooth checkout, and a clean admin back office.",
+        "timeline": "12 weeks",
+        "role": "Product Strategy, UX, Development",
+        "services": ["E-commerce UX", "Payment Integration", "Admin Dashboard"],
+        "stack": ["Next.js", "Stripe", "MongoDB", "Vercel"],
+        "challenge": "The client struggled with cart abandonment and limited inventory visibility across stores.",
+        "solution": [
+          "Built a fast search and filtering system.",
+          "Streamlined checkout with saved addresses and wallet payments.",
+          "Delivered a unified inventory dashboard for store managers."
+        ],
+        "highlights": [
+          "Optimized collection browsing with smart filters.",
+          "Live inventory sync for multi-store ops.",
+          "Role-based admin controls."
+        ],
+        "metrics": [
+          { "label": "Conversion rate", "value": "+23%" },
+          { "label": "Cart abandonment", "value": "-31%" },
+          { "label": "Repeat purchases", "value": "+18%" }
+        ],
+        "deliverables": ["E-commerce website", "Admin dashboard", "Analytics reporting"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Product listing",
+            "caption": "Product listing and filtering.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          },
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Checkout flow",
+            "caption": "Fast checkout experience.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "healthcare-clinic-website",
+      "slug": "healthcare-clinic-website",
+      "title": "Healthcare Clinic Website",
+      "category": "web",
+      "description": "Professional medical website with online appointment booking, patient portal, and telemedicine features.",
+      "client": "City Healthcare Clinic",
+      "results": "300+ monthly bookings",
+      "tags": ["React", "Node.js", "MySQL", "Responsive"],
+      "year": "2024",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "Clinic website preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "A patient-first digital experience with quick appointment booking and clear service education.",
+        "timeline": "6 weeks",
+        "role": "UX, Web Development",
+        "services": ["Appointment Booking", "Patient Portal", "SEO"],
+        "stack": ["React", "Node.js", "MySQL"],
+        "challenge": "Patients were calling for basic information and appointment slots were often double-booked.",
+        "solution": [
+          "Built a booking flow with real-time availability.",
+          "Added patient education pages for common treatments.",
+          "Integrated reminders to reduce no-shows."
+        ],
+        "highlights": ["Clear doctor profiles", "Insurance and pricing clarity", "Fast booking on mobile"],
+        "metrics": [
+          { "label": "Bookings", "value": "+300/mo" },
+          { "label": "No-shows", "value": "-22%" },
+          { "label": "Inbound calls", "value": "-35%" }
+        ],
+        "deliverables": ["Clinic website", "Booking system", "Patient portal"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Clinic booking screen",
+            "caption": "Booking flow and doctor selection.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "restaurant-ordering-app",
+      "slug": "restaurant-ordering-app",
+      "title": "Restaurant Ordering App",
+      "category": "app",
+      "description": "Mobile app for online food ordering with real-time tracking, multiple payment options, and loyalty program.",
+      "client": "Premium Restaurant Chain",
+      "results": "2000+ active users",
+      "tags": ["React Native", "Firebase", "Razorpay"],
+      "year": "2024",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "Restaurant app preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "A fast ordering experience with menu personalization and real-time kitchen updates.",
+        "timeline": "10 weeks",
+        "role": "Product, UX, App Development",
+        "services": ["Mobile UX", "Order Tracking", "Payments"],
+        "stack": ["React Native", "Firebase", "Razorpay"],
+        "challenge": "Customers needed quicker repeat ordering and accurate ETA updates.",
+        "solution": [
+          "Created a smart reorder flow and favorites list.",
+          "Added live order tracking with kitchen status.",
+          "Integrated loyalty rewards and coupon handling."
+        ],
+        "highlights": ["Quick reorder", "Live tracking", "Rewards program"],
+        "metrics": [
+          { "label": "Active users", "value": "2000+" },
+          { "label": "Avg. order value", "value": "+18%" },
+          { "label": "Repeat orders", "value": "+27%" }
+        ],
+        "deliverables": ["iOS and Android app", "Admin order dashboard"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Order tracking",
+            "caption": "Order tracking and status updates.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corporate-branding-package",
+      "slug": "corporate-branding-package",
+      "title": "Corporate Branding Package",
+      "category": "design",
+      "description": "Complete brand identity including logo, business cards, letterheads, and brand guidelines.",
+      "client": "Tech Startup",
+      "results": "Complete brand refresh",
+      "tags": ["Adobe Suite", "Figma", "Brand Identity"],
+      "year": "2023",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "Branding kit preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "A cohesive identity system built to scale across product, sales, and investor materials.",
+        "timeline": "4 weeks",
+        "role": "Brand Strategy, Visual Design",
+        "services": ["Brand Identity", "Collateral Design", "Guidelines"],
+        "stack": ["Figma", "Adobe Suite"],
+        "challenge": "The startup lacked a consistent voice and visual system across channels.",
+        "solution": [
+          "Defined a brand tone and message pillars.",
+          "Built a modular identity kit with typography and color.",
+          "Created a usage guide for internal teams."
+        ],
+        "highlights": ["Logo suite", "Investor deck styling", "Social templates"],
+        "metrics": [
+          { "label": "Brand recall", "value": "+31%" },
+          { "label": "Sales enablement", "value": "+22%" },
+          { "label": "Time to publish", "value": "-40%" }
+        ],
+        "deliverables": ["Logo system", "Brand guidelines", "Marketing collateral"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Brand system",
+            "caption": "Core brand system components.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "salon-booking-system",
+      "slug": "salon-booking-system",
+      "title": "Salon Booking System",
+      "category": "web",
+      "description": "Online booking platform with service catalog, staff management, and automated reminders.",
+      "client": "Luxury Salon and Spa",
+      "results": "85% reduction in no-shows",
+      "tags": ["WordPress", "PHP", "Booking System"],
+      "year": "2023",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "Salon booking preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "An online booking and service catalog that fits premium salon workflows.",
+        "timeline": "5 weeks",
+        "role": "UX, Web Development",
+        "services": ["Booking UX", "Service Catalog", "Automation"],
+        "stack": ["WordPress", "PHP"],
+        "challenge": "The salon had heavy phone traffic and inconsistent appointment records.",
+        "solution": [
+          "Integrated a smart booking calendar with staff availability.",
+          "Added service bundles with time estimates.",
+          "Automated reminders and review requests."
+        ],
+        "highlights": ["Service bundles", "Staff scheduling", "Automated reminders"],
+        "metrics": [
+          { "label": "No-shows", "value": "-85%" },
+          { "label": "Online bookings", "value": "+64%" },
+          { "label": "Customer retention", "value": "+28%" }
+        ],
+        "deliverables": ["Booking website", "Customer CRM", "Reminder automation"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Salon booking UI",
+            "caption": "Booking calendar and service menu.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seo-digital-marketing-campaign",
+      "slug": "seo-digital-marketing-campaign",
+      "title": "SEO and Digital Marketing Campaign",
+      "category": "marketing",
+      "description": "Comprehensive SEO strategy with content marketing, link building, and local SEO optimization.",
+      "client": "Manufacturing Company",
+      "results": "+250% organic traffic",
+      "tags": ["SEO", "Content Marketing", "Analytics"],
+      "year": "2023",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "Marketing analytics preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "A local SEO and content system that turned search demand into steady inbound leads.",
+        "timeline": "6 months",
+        "role": "SEO Strategy, Content, Analytics",
+        "services": ["SEO", "Content Marketing", "Local Listings"],
+        "stack": ["GA4", "Search Console", "WordPress"],
+        "challenge": "The website was invisible in local search results and had weak content depth.",
+        "solution": [
+          "Built a keyword-led content roadmap.",
+          "Improved on-page structure and internal linking.",
+          "Optimized local listings and review cadence."
+        ],
+        "highlights": ["Local visibility", "Content clusters", "Monthly reporting"],
+        "metrics": [
+          { "label": "Organic traffic", "value": "+250%" },
+          { "label": "Qualified leads", "value": "+38%" },
+          { "label": "Top 3 rankings", "value": "18 keywords" }
+        ],
+        "deliverables": ["SEO strategy", "Content program", "Reporting"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "SEO reporting",
+            "caption": "Monthly SEO reporting dashboard.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fitness-tracking-mobile-app",
+      "slug": "fitness-tracking-mobile-app",
+      "title": "Fitness Tracking Mobile App",
+      "category": "app",
+      "description": "Cross-platform fitness app with workout plans, progress tracking, and nutrition guidance.",
+      "client": "Fitness Coach",
+      "results": "5000+ downloads",
+      "tags": ["Flutter", "Firebase", "Push Notifications"],
+      "year": "2023",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "Fitness app preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "An approachable fitness companion that keeps users consistent with personalized plans.",
+        "timeline": "9 weeks",
+        "role": "Product, UX, App Development",
+        "services": ["Workout Planning", "Progress Tracking", "Notifications"],
+        "stack": ["Flutter", "Firebase"],
+        "challenge": "The client needed a reliable habit-building flow and easy progress tracking.",
+        "solution": [
+          "Built personalized workout plans with weekly goals.",
+          "Added progress dashboards with streaks and milestones.",
+          "Included push notifications and reminders."
+        ],
+        "highlights": ["Personalized plans", "Streak tracking", "Nutrition prompts"],
+        "metrics": [
+          { "label": "Downloads", "value": "5000+" },
+          { "label": "Monthly retention", "value": "+24%" },
+          { "label": "Workout completion", "value": "+32%" }
+        ],
+        "deliverables": ["Cross-platform app", "Analytics integration"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Fitness progress",
+            "caption": "Progress tracking and streaks.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "educational-institute-website",
+      "slug": "educational-institute-website",
+      "title": "Educational Institute Website",
+      "category": "web",
+      "description": "Interactive website with course catalog, student portal, online classes, and payment gateway.",
+      "client": "Coaching Institute",
+      "results": "+180% student enrollment",
+      "tags": ["Next.js", "LMS Integration", "Video Streaming"],
+      "year": "2023",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "Education website preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "A student-first portal that simplifies course discovery and admissions.",
+        "timeline": "7 weeks",
+        "role": "UX, Web Development",
+        "services": ["Course Catalog", "Student Portal", "Payments"],
+        "stack": ["Next.js", "Video Streaming"],
+        "challenge": "The institute needed better course visibility and an easier enrollment flow.",
+        "solution": [
+          "Built a searchable course catalog and filters.",
+          "Added secure payment and online admission.",
+          "Integrated streaming for online classes."
+        ],
+        "highlights": ["Course finder", "Online admission", "Student dashboard"],
+        "metrics": [
+          { "label": "Enrollments", "value": "+180%" },
+          { "label": "Lead to admission", "value": "+29%" },
+          { "label": "Support tickets", "value": "-20%" }
+        ],
+        "deliverables": ["Institute website", "Student portal"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Course catalog",
+            "caption": "Course catalog and filters.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "real-estate-portal",
+      "slug": "real-estate-portal",
+      "title": "Real Estate Portal",
+      "category": "web",
+      "description": "Property listing platform with advanced search, virtual tours, and lead management system.",
+      "client": "Real Estate Agency",
+      "results": "500+ property listings",
+      "tags": ["React", "Node.js", "Maps"],
+      "year": "2022",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "Real estate portal preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "A high-performing listing platform that connects buyers and agents with fewer steps.",
+        "timeline": "9 weeks",
+        "role": "UX, Web Development",
+        "services": ["Listing UX", "Lead Capture", "Virtual Tours"],
+        "stack": ["React", "Node.js", "Maps"],
+        "challenge": "Users struggled to find listings quickly and agents had poor lead visibility.",
+        "solution": [
+          "Added map-based search and saved filters.",
+          "Built lead routing with contact preferences.",
+          "Integrated virtual tour embeds."
+        ],
+        "highlights": ["Map search", "Saved filters", "Lead routing"],
+        "metrics": [
+          { "label": "Listings", "value": "500+" },
+          { "label": "Qualified leads", "value": "+33%" },
+          { "label": "Inquiry response", "value": "-40%" }
+        ],
+        "deliverables": ["Listing platform", "Agent dashboard"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Listing search",
+            "caption": "Map search and listing cards.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "social-media-management",
+      "slug": "social-media-management",
+      "title": "Social Media Management",
+      "category": "marketing",
+      "description": "Complete social media strategy and management for multiple platforms with content creation.",
+      "client": "Beauty Brand",
+      "results": "+400% engagement rate",
+      "tags": ["Instagram", "Facebook", "Content Strategy"],
+      "year": "2022",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "Social media campaign preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "A content engine and posting system that grew engagement and community trust.",
+        "timeline": "5 months",
+        "role": "Content Strategy, Community",
+        "services": ["Content Planning", "Community Management", "Campaigns"],
+        "stack": ["Meta Suite", "Canva", "Analytics"],
+        "challenge": "The brand had inconsistent content and low engagement across platforms.",
+        "solution": [
+          "Built a monthly content calendar with themes.",
+          "Launched product education mini-series.",
+          "Optimized posting schedule with A/B tests."
+        ],
+        "highlights": ["Content calendar", "Community responses", "Influencer collabs"],
+        "metrics": [
+          { "label": "Engagement", "value": "+400%" },
+          { "label": "Follower growth", "value": "+62%" },
+          { "label": "Campaign CTR", "value": "+18%" }
+        ],
+        "deliverables": ["Monthly content plan", "Campaign reporting"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Social content grid",
+            "caption": "Content grid and campaign visuals.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "manufacturing-company-website",
+      "slug": "manufacturing-company-website",
+      "title": "Manufacturing Company Website",
+      "category": "web",
+      "description": "B2B website with product catalog, inquiry system, and company profile for industrial clients.",
+      "client": "Steel Manufacturing",
+      "results": "100+ B2B inquiries per month",
+      "tags": ["Corporate Design", "B2B Portal", "CMS"],
+      "year": "2022",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "Manufacturing website preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "A high-trust B2B site with technical product data and strong inquiry flows.",
+        "timeline": "6 weeks",
+        "role": "UX, Web Development",
+        "services": ["Product Catalog", "Lead Capture", "CMS"],
+        "stack": ["CMS", "SEO"],
+        "challenge": "Product data was scattered and sales teams lacked qualified inquiries.",
+        "solution": [
+          "Built a structured product catalog with specs.",
+          "Added inquiry forms with qualification fields.",
+          "Improved technical SEO and page speed."
+        ],
+        "highlights": ["Spec sheets", "Inquiry routing", "Case studies"],
+        "metrics": [
+          { "label": "B2B inquiries", "value": "100+/mo" },
+          { "label": "Avg. time on site", "value": "+28%" },
+          { "label": "Organic traffic", "value": "+41%" }
+        ],
+        "deliverables": ["B2B website", "Product catalog"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "Industrial catalog",
+            "caption": "Catalog and inquiry flow.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "startup-mvp-development",
+      "slug": "startup-mvp-development",
+      "title": "Startup MVP Development",
+      "category": "app",
+      "description": "Minimum viable product development for tech startup with core features and scalable architecture.",
+      "client": "Tech Startup",
+      "results": "Launched in 8 weeks",
+      "tags": ["React Native", "Node.js", "AWS"],
+      "year": "2022",
+      "thumbnail": {
+        "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+        "alt": "MVP preview",
+        "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+      },
+      "caseStudy": {
+        "intro": "A lean MVP that validated product-market fit while keeping the roadmap flexible.",
+        "timeline": "8 weeks",
+        "role": "Product, UX, App Development",
+        "services": ["MVP Scope", "Rapid Development", "Cloud Setup"],
+        "stack": ["React Native", "Node.js", "AWS"],
+        "challenge": "The startup needed a fast launch without sacrificing stability.",
+        "solution": [
+          "Scoped core features into a 2-sprint build.",
+          "Built analytics and feedback loops.",
+          "Launched with scalable backend services."
+        ],
+        "highlights": ["Rapid prototyping", "Scalable backend", "Analytics ready"],
+        "metrics": [
+          { "label": "Launch time", "value": "8 weeks" },
+          { "label": "Beta signups", "value": "1200+" },
+          { "label": "Investor demos", "value": "4" }
+        ],
+        "deliverables": ["MVP app", "Admin portal", "Analytics"],
+        "gallery": [
+          {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%23f8fafc'/><stop offset='100%' stop-color='%23e2e8f0'/></linearGradient></defs><rect width='1600' height='900' fill='url(%23g)'/><text x='50%' y='50%' fill='%2394a3b8' font-size='48' font-family='Arial' dominant-baseline='middle' text-anchor='middle'>Image%20Placeholder</text></svg>",
+            "alt": "MVP workflow",
+            "caption": "Core flows and onboarding.",
+            "blurDataURL": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='22' viewBox='0 0 40 22'><rect width='40' height='22' fill='%23e2e8f0'/></svg>"
+          }
+        ]
+      }
+    }
+  ]
+}

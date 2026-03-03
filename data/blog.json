@@ -1,0 +1,133 @@
+{
+  "categories": [
+    "All",
+    "Web Development",
+    "Digital Marketing",
+    "SEO",
+    "Social Media",
+    "Design",
+    "Technology"
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Top 10 Web Design Trends for 2026",
+      "category": "Web Development",
+      "excerpt": "Discover the latest web design trends that will dominate the digital landscape in 2026, from AI-powered designs to immersive 3D experiences.",
+      "image": "https://images.unsplash.com/photo-1547658718-1cdaa0852790?w=800&q=80",
+      "date": "February 5, 2026",
+      "author": "Help Me Buddy Team",
+      "readTime": "5 min read"
+    },
+    {
+      "id": 2,
+      "title": "Social Media Engagement Checklist (Free Download)",
+      "category": "Social Media",
+      "excerpt": "Boost your social media presence with our comprehensive engagement checklist. Learn strategies to increase likes, shares, and meaningful interactions.",
+      "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&q=80",
+      "date": "February 3, 2026",
+      "author": "Marketing Team",
+      "readTime": "4 min read"
+    },
+    {
+      "id": 3,
+      "title": "Salon Branding Tips That Attract Instagram Followers",
+      "category": "Social Media",
+      "excerpt": "Transform your salon's Instagram presence with proven branding strategies that attract and retain followers while driving bookings.",
+      "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&q=80",
+      "date": "January 30, 2026",
+      "author": "Social Media Team",
+      "readTime": "6 min read"
+    },
+    {
+      "id": 4,
+      "title": "SEO Best Practices for Small Businesses in 2026",
+      "category": "SEO",
+      "excerpt": "Learn essential SEO strategies that help small businesses rank higher on Google and attract more organic traffic without breaking the bank.",
+      "image": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=800&q=80",
+      "date": "January 28, 2026",
+      "author": "SEO Team",
+      "readTime": "7 min read"
+    },
+    {
+      "id": 5,
+      "title": "The Power of AI in Modern Web Development",
+      "category": "Technology",
+      "excerpt": "Explore how artificial intelligence is revolutionizing web development, from automated coding to personalized user experiences.",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+      "date": "January 25, 2026",
+      "author": "Tech Team",
+      "readTime": "8 min read"
+    },
+    {
+      "id": 6,
+      "title": "Creating a Winning Digital Marketing Strategy",
+      "category": "Digital Marketing",
+      "excerpt": "Step-by-step guide to building a comprehensive digital marketing strategy that delivers measurable results and ROI for your business.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+      "date": "January 22, 2026",
+      "author": "Marketing Team",
+      "readTime": "10 min read"
+    },
+    {
+      "id": 7,
+      "title": "Responsive Design: Mobile-First Approach Explained",
+      "category": "Web Development",
+      "excerpt": "Why mobile-first design is crucial for modern websites and how to implement it effectively for better user experience and SEO.",
+      "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80",
+      "date": "January 20, 2026",
+      "author": "Development Team",
+      "readTime": "6 min read"
+    },
+    {
+      "id": 8,
+      "title": "Color Psychology in Brand Design",
+      "category": "Design",
+      "excerpt": "Understand how colors influence customer perception and behavior, and learn to choose the perfect palette for your brand identity.",
+      "image": "https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=800&q=80",
+      "date": "January 18, 2026",
+      "author": "Design Team",
+      "readTime": "5 min read"
+    },
+    {
+      "id": 9,
+      "title": "E-commerce Website Optimization Tips for Higher Conversions",
+      "category": "Web Development",
+      "excerpt": "Proven techniques to optimize your e-commerce website for better conversions, from checkout process to product pages.",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+      "date": "January 15, 2026",
+      "author": "E-commerce Team",
+      "readTime": "9 min read"
+    },
+    {
+      "id": 10,
+      "title": "Local SEO Strategies for Small Businesses",
+      "category": "SEO",
+      "excerpt": "Master local SEO to dominate your area's search results and attract more customers from your community.",
+      "image": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80",
+      "date": "January 12, 2026",
+      "author": "SEO Team",
+      "readTime": "7 min read"
+    },
+    {
+      "id": 11,
+      "title": "Building Brand Authority Through Content Marketing",
+      "category": "Digital Marketing",
+      "excerpt": "Learn how to establish your brand as an industry authority through strategic content marketing and thought leadership.",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80",
+      "date": "January 10, 2026",
+      "author": "Content Team",
+      "readTime": "8 min read"
+    },
+    {
+      "id": 12,
+      "title": "Instagram Reels vs TikTok: Which Platform is Right for Your Business?",
+      "category": "Social Media",
+      "excerpt": "Compare Instagram Reels and TikTok to determine which short-form video platform best suits your business goals and audience.",
+      "image": "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=800&q=80",
+      "date": "January 8, 2026",
+      "author": "Social Media Team",
+      "readTime": "6 min read"
+    }
+  ]
+}
